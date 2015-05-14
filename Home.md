@@ -1,2 +1,2 @@
-![MeG - Logo](https://www.dropbox.com/s/l09iy713p3rlsge/meg_logo.jpg?dl=0)
+![MeG - Logo](http://i58.tinypic.com/15rjrpi.jpg)
 Welcome to the MeG wiki!
