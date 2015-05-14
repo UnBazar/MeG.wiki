@@ -1,2 +1,2 @@
-![MeG - Logo](https://drive.google.com/open?id=0BzrWZkWE3Tqpc09PSXRyVWVhMkE&authuser=0)
+![MeG - Logo](https://www.dropbox.com/s/l09iy713p3rlsge/meg_logo.jpg?dl=0)
 Welcome to the MeG wiki!
